@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "AuthApp",
-    "slug": "AuthApp",
+    "name": "FaceAuth",
+    "slug": "FaceAuth",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/l1.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/l1.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
@@ -17,13 +17,21 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/l1.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "usesCleartextTraffic": true,
+      "permissions": ["CAMERA", "INTERNET"],
+      "edgeToEdgeEnabled": true,
+      "package": "com.salman_alfarizi.FaceAuth"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "9582b0ae-ee4f-4e16-85c1-d6cf4d5fa4f2"
+      }
     }
   }
 }

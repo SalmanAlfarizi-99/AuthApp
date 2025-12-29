@@ -1,0 +1,7 @@
+rm -rf android ios
+npx expo prebuild
+
+eas build:configure
+eas build -p android --profile preview
+
+

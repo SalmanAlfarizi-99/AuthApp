@@ -1,0 +1,34 @@
+# fastapi
+# uvicorn
+# python-multipart
+# pydantic
+# numpy
+# opencv-python
+# scikit-learn
+# keras-facenet
+# dlib
+# imutils
+# mediapipe
+# matplotlib
+# pillow
+# seaborn
+# fpdf
+# pandas
+
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+pydantic==1.10.15
+numpy==1.26.4
+opencv-python==4.10.0.84
+scikit-learn==1.5.1
+keras-facenet==0.3.2
+dlib==19.24.6
+imutils==0.5.4
+mediapipe==0.10.14
+matplotlib==3.9.2
+pillow==10.4.0
+seaborn==0.13.2
+fpdf==1.7.2
+pandas==2.2.2
+
